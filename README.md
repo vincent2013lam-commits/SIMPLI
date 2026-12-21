@@ -4,13 +4,15 @@ Interested in making a Task-ticking timer? See this guide to making a study time
 
 # SETTING UP
 
-For starters, use the OPL Kicad Library I added into my repo. Head onto Kicad (if u don't have it, install it) add this file on the symbol library (specific project library)
+For starters, use the OPL Kicad Library I added into my repo. It should be a ZIP file (you know with a zipper???), extract it, and move it somewhere safe.
+
+Head onto Kicad (if u don't have it, install it) add this file on the symbol library (specific project library) It should be the SEEED Studio XIAO SERIES Library file in the OPL.
 
 
 <img width="1501" height="992" alt="image" src="https://github.com/user-attachments/assets/7ae39739-cc8a-44ea-93c3-571633925a34" />
 
 
-then go to the Footprint Library and add this, but first...
+Then go to the Footprint Library and add this, but first...
 
 - select the Seeed Studio Series Library thingy, just itself
 - add it to the footprint library (specific project library)
