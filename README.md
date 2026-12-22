@@ -45,12 +45,56 @@ Oh yea, make sure to Assign the Footprints like so...
 
 Alright now onto the PCB (the easier part)
 
-Place the parts and wiring the necesary components using F.Cu. Then draw the border using Edge.Cuts.
+Place the parts and wiring the necesary components using F.Cu. Then draw the border using Edge.Cuts (Size it 50mm x 50mm, recommended).
 
 Tip - Use x to wire the components
 
 
 <img width="612" height="622" alt="Screenshot 2026-12-20 165636" src="https://github.com/user-attachments/assets/65d9967e-449c-46ef-94db-6991a7f04de5" />
+
+At this point, we have the physical version of the buzzer and the pins, but our microcontroller is flat! To solve this, click on the link below, 
+
+https://grabcad.com/library/seeed-studio-xiao-esp32c3-1 
+
+Create an account, and then click "Download Files". You'll get a zip folder containing the step folder for the microcontroller. Extract it and head over to the PCB editor.
+
+Click on U1 (the ESP32), press U, and head over to "3D Models", click on the folder icon and look for the step folder. Choose it and you get the physical version of the microcontroller!!! Off to cading!
+
+Export the PCB design from "File" and export it as a step file. We'll use this for cading.
+
+Take a look at the 3D Viewer!
+
+
+<img width="715" height="598" alt="Screenshot 2026-12-21 154824" src="https://github.com/user-attachments/assets/24c0b3d7-d9b0-4dc3-a3b0-acaf6ebdc854" />
+
+
+
+# 3D Modeling
+
+For this, I recommend Onshape, a personal fav. Head over and create new document, then import the step file you just exported.
+
+
+<img width="389" height="216" alt="Screenshot 2026-12-21 162227" src="https://github.com/user-attachments/assets/0d27e854-a8b5-4c5d-9e2b-c073e8e3946d" />
+
+Create a custom built cube by
+
+- Sketch
+- Center Rectangle
+- Set dimensions to a square (62mm x 62mm) (Click on a side, press d, set length)
+- Extrude by a height of 62mm (cube obviously)
+- Shell it with a thickness of 2.5mm on the bottom face
+
+If you don't comprehend what I just said, that's okay!, use the search bar for any unusual terms, simple as that!
+
+
+<img width="1469" height="838" alt="image" src="https://github.com/user-attachments/assets/3fd48117-73f1-4922-9f56-ea1b2025f4fc" />
+
+
+Combine the parts together (the PCB design and the custom cube), and align the PCB inside the cube.
+
+<img width="1088" height="800" alt="Screenshot 2026-12-21 162313" src="https://github.com/user-attachments/assets/c16ecefc-5eaf-4896-898f-cc33ea9a64bb" />
+
+
 
 
 
